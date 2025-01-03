@@ -26,5 +26,12 @@
     "throughput_mb_s": 2462.174,
     "iops": 80847.4,
     "latency_ms": 3.395
+  },
+  {
+    "scenario": "xfs-64k-elbencho",
+    "tool": "elbencho",
+    "throughput_mb_s": 1570.162,
+    "iops": 24805.6,
+    "latency_ms": 2.101
   }
 ]
