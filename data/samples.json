@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "scenario": "nvme-1m-elbencho",
+    "tool": "elbencho",
+    "throughput_mb_s": 3085.954,
+    "iops": 49187.8,
+    "latency_ms": 9.358
+  }
+]
