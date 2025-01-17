@@ -320,5 +320,12 @@
     "throughput_mb_s": 140.187,
     "iops": 36741.1,
     "latency_ms": 7.101
+  },
+  {
+    "scenario": "ext4-1m-fio",
+    "tool": "fio",
+    "throughput_mb_s": 497.481,
+    "iops": 23831.4,
+    "latency_ms": 0.89
   }
 ]
