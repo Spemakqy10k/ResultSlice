@@ -397,5 +397,12 @@
     "throughput_mb_s": 3608.43,
     "iops": 46197.4,
     "latency_ms": 1.048
+  },
+  {
+    "scenario": "nvme-16k-elbencho",
+    "tool": "elbencho",
+    "throughput_mb_s": 1529.408,
+    "iops": 36104.3,
+    "latency_ms": 2.929
   }
 ]
