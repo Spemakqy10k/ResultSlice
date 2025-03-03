@@ -1202,5 +1202,12 @@
     "throughput_mb_s": 3556.095,
     "iops": 80460.6,
     "latency_ms": 2.672
+  },
+  {
+    "scenario": "mdraid0-1m-fio",
+    "tool": "fio",
+    "throughput_mb_s": 173.483,
+    "iops": 67533.2,
+    "latency_ms": 2.813
   }
 ]
