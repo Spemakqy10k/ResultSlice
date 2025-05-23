@@ -2735,5 +2735,12 @@
     "throughput_mb_s": 2415.495,
     "iops": 18665.4,
     "latency_ms": 1.682
+  },
+  {
+    "scenario": "zfs-4m-elbencho",
+    "tool": "elbencho",
+    "throughput_mb_s": 962.632,
+    "iops": 79554.8,
+    "latency_ms": 0.466
   }
 ]
