@@ -2763,5 +2763,12 @@
     "throughput_mb_s": 777.004,
     "iops": 33333.8,
     "latency_ms": 1.973
+  },
+  {
+    "scenario": "ext4-4m-elbencho",
+    "tool": "elbencho",
+    "throughput_mb_s": 3193.943,
+    "iops": 11716.4,
+    "latency_ms": 5.3
   }
 ]
