@@ -3050,5 +3050,12 @@
     "throughput_mb_s": 564.625,
     "iops": 19038.7,
     "latency_ms": 5.299
+  },
+  {
+    "scenario": "ext4-16k-fio",
+    "tool": "fio",
+    "throughput_mb_s": 3365.891,
+    "iops": 17758.5,
+    "latency_ms": 4.11
   }
 ]
