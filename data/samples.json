@@ -3855,5 +3855,12 @@
     "throughput_mb_s": 173.796,
     "iops": 21495.6,
     "latency_ms": 3.349
+  },
+  {
+    "scenario": "btrfs-16k-fio",
+    "tool": "fio",
+    "throughput_mb_s": 2624.062,
+    "iops": 11738.1,
+    "latency_ms": 3.092
   }
 ]
