@@ -4569,5 +4569,12 @@
     "throughput_mb_s": 698.382,
     "iops": 74015.6,
     "latency_ms": 2.198
+  },
+  {
+    "scenario": "nvme-1m-elbencho",
+    "tool": "elbencho",
+    "throughput_mb_s": 2270.834,
+    "iops": 2439.8,
+    "latency_ms": 8.515
   }
 ]
