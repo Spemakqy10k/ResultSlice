@@ -4604,5 +4604,12 @@
     "throughput_mb_s": 2273.297,
     "iops": 16082.6,
     "latency_ms": 7.902
+  },
+  {
+    "scenario": "nvme-16k-fio",
+    "tool": "fio",
+    "throughput_mb_s": 2705.569,
+    "iops": 78051.6,
+    "latency_ms": 6.025
   }
 ]
