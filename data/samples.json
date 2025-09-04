@@ -4688,5 +4688,12 @@
     "throughput_mb_s": 3444.527,
     "iops": 29936.2,
     "latency_ms": 0.271
+  },
+  {
+    "scenario": "mdraid0-16k-elbencho",
+    "tool": "elbencho",
+    "throughput_mb_s": 2739.371,
+    "iops": 73524.7,
+    "latency_ms": 2.044
   }
 ]
