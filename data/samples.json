@@ -4681,5 +4681,12 @@
     "throughput_mb_s": 3467.563,
     "iops": 82172.3,
     "latency_ms": 6.413
+  },
+  {
+    "scenario": "xfs-64k-fio",
+    "tool": "fio",
+    "throughput_mb_s": 3444.527,
+    "iops": 29936.2,
+    "latency_ms": 0.271
   }
 ]
