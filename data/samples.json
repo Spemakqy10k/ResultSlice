@@ -4807,5 +4807,12 @@
     "throughput_mb_s": 1302.562,
     "iops": 37500.2,
     "latency_ms": 3.81
+  },
+  {
+    "scenario": "nvme-4m-elbencho",
+    "tool": "elbencho",
+    "throughput_mb_s": 1199.879,
+    "iops": 34777.2,
+    "latency_ms": 8.431
   }
 ]
