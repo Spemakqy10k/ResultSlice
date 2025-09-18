@@ -4975,5 +4975,12 @@
     "throughput_mb_s": 1300.978,
     "iops": 38024.2,
     "latency_ms": 8.703
+  },
+  {
+    "scenario": "btrfs-1m-elbencho",
+    "tool": "elbencho",
+    "throughput_mb_s": 3877.722,
+    "iops": 60090.9,
+    "latency_ms": 8.575
   }
 ]
