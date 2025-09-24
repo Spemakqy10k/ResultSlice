@@ -5073,5 +5073,12 @@
     "throughput_mb_s": 3483.677,
     "iops": 68839.8,
     "latency_ms": 2.871
+  },
+  {
+    "scenario": "mdraid0-4k-fio",
+    "tool": "fio",
+    "throughput_mb_s": 813.807,
+    "iops": 71396.4,
+    "latency_ms": 7.075
   }
 ]
