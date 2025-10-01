@@ -5199,5 +5199,12 @@
     "throughput_mb_s": 2367.083,
     "iops": 27362.2,
     "latency_ms": 3.314
+  },
+  {
+    "scenario": "zfs-1m-fio",
+    "tool": "fio",
+    "throughput_mb_s": 1297.104,
+    "iops": 88088.2,
+    "latency_ms": 5.508
   }
 ]
