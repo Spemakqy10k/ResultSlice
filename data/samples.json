@@ -5948,5 +5948,12 @@
     "throughput_mb_s": 4007.462,
     "iops": 23962.8,
     "latency_ms": 0.956
+  },
+  {
+    "scenario": "zfs-16k-elbencho",
+    "tool": "elbencho",
+    "throughput_mb_s": 2947.428,
+    "iops": 21204.5,
+    "latency_ms": 1.592
   }
 ]
