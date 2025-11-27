@@ -6396,5 +6396,12 @@
     "throughput_mb_s": 3370.984,
     "iops": 82744.8,
     "latency_ms": 6.49
+  },
+  {
+    "scenario": "btrfs-4m-fio",
+    "tool": "fio",
+    "throughput_mb_s": 3819.592,
+    "iops": 75414.8,
+    "latency_ms": 1.739
   }
 ]
