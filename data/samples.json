@@ -6662,5 +6662,12 @@
     "throughput_mb_s": 938.876,
     "iops": 7956.6,
     "latency_ms": 0.779
+  },
+  {
+    "scenario": "nvme-64k-fio",
+    "tool": "fio",
+    "throughput_mb_s": 1988.709,
+    "iops": 51592.8,
+    "latency_ms": 8.173
   }
 ]
