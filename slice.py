@@ -16,7 +16,8 @@ from typing import Iterable
 LINE = re.compile(r"^\s*(?P<tool>elbencho|fio)\s+(?P<scenario>[\w./-]+)\s+"
                   r"throughput=(?P<throughput>[0-9.]+)(?P<tunit>[KMG]?B/s)\s+"
                   r"iops=(?P<iops>[0-9.]+)\s+lat=(?P<lat>[0-9.]+)ms", re.I)
-UNITS = {"B/s": 1, "KB/s": 10**3, "MB/s": 10**6, "GB/s": 10**9}
+# scale to MB/s: the table is compared in MB/s, so the unit is normalised once here
+UNITS = {"B": 1e-6, "KB": 1e-3, "MB": 1.0, "GB": 1e3}
 
 
 @dataclass(frozen=True)
@@ -33,8 +34,9 @@ def parse_line(line: str) -> Sample | None:
     if not m:
         return None
     try:
-        thr = float(m.group("throughput")) * UNITS[m.group("tunit").upper()]
-        return Sample(m.group("tool").lower(), m.group("scenario"), round(thr / 10**6, 3),
+        unit = m.group("tunit").upper().replace("/S", "")   # "MB/s" -> "MB"
+        thr = float(m.group("throughput")) * UNITS[unit]
+        return Sample(m.group("tool").lower(), m.group("scenario"), round(thr, 3),
                       float(m.group("iops")), float(m.group("lat")))
     except (KeyError, ValueError):
         return None
